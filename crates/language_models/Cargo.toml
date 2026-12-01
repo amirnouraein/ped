@@ -31,6 +31,7 @@ cloud_api_client.workspace = true
 cloud_api_types.workspace = true
 cloud_llm_client = { workspace = true, optional = true }
 collections.workspace = true
+db.workspace = true
 component.workspace = true
 convert_case.workspace = true
 copilot_chat.workspace = true
